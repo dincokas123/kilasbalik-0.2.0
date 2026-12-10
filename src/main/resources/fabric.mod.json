@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "kilasbalik",
+  "version": "0.3.0",
+  "name": "KilasBalik",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "id.kilasbalik.KilasBalik"
+    ],
+    "voicechat": [
+      "id.kilasbalik.SuaraPlugin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
